@@ -117,6 +117,17 @@ hindi-evidence-board-documentary/
 
 ---
 
+## Demo Output (Rendered with This Skill)
+
+A 10-second `16:9` (`1920x1080`, 30 fps) evidence-board + vintage 2D silent-film demo rendered using [`examples/render_demo.py`](examples/render_demo.py) with synthesized `-14 LUFS` sound bed:
+
+- **Video:** [`examples/demo_hindi_documentary.mp4`](examples/demo_hindi_documentary.mp4)
+- **Visual QC Contact Sheet:**
+
+![Hindi Evidence-Board Documentary Contact Sheet](examples/contact_sheet.png)
+
+---
+
 ## Keywords & Use Cases
 
 `hindi-documentary` · `evidence-board` · `ai-video-generator` · `youtube-documentary` · `python-video-engine` · `ffmpeg` · `pycairo` · `agent-skills` · `claude-skills` · `antigravity-skills`

@@ -1,8 +1,10 @@
 __pycache__/
 *.py[cod]
 *.mp4
+!examples/demo_hindi_documentary.mp4
 *.wav
 *.mp3
 *.png
+!examples/contact_sheet.png
 .DS_Store
 Thumbs.db
