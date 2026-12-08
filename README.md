@@ -11,6 +11,10 @@
 
 ---
 
+> **Why This Exists (Free Alternative to Paid Workflows):** Creators often spend heavy money on editors or expensive **Claude** subscriptions to produce this exact style of evidence-board documentary videos and Reels. With this open-source skill, you can now generate the same studio-grade 1080p documentaries **for free using Gemini** — from India-focused research and Hindi scriptwriting to final `-14 LUFS` MP4 render.
+
+---
+
 ## Core Capabilities
 
 - **Single Continuous Camera (Zero Hard Cuts):** Smoothly glides, pushes, pulls, pans, and tilts across an expansive `5000x4100` world canvas using eased interpolation and log-space zoom—transitioning only via iris wipes into vintage 2D cutaways and a glitch cut into the final title.
